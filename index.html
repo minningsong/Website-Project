@@ -7,24 +7,27 @@
   <meta name="description" content="mechatronics engineering student at uwaterloo. building robots, embedded hardware, and mechanical systems.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://minningsong.vercel.app/">
-  <meta property="og:title" content="Minning Song — Mechatronics Engineering @ UWaterloo">
+  <meta property="og:title" content="Minning Song | Mechatronics Engineering @ UWaterloo">
   <meta property="og:description" content="mechatronics engineering student at uwaterloo. building robots, embedded hardware, and mechanical systems.">
   <meta property="og:image" content="https://minningsong.vercel.app/assets/img/og-preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Minning Song — Mechatronics Engineering @ UWaterloo">
+  <meta name="twitter:title" content="Minning Song | Mechatronics Engineering @ UWaterloo">
   <meta name="twitter:description" content="mechatronics engineering student at uwaterloo. building robots, embedded hardware, and mechanical systems.">
   <meta name="twitter:image" content="https://minningsong.vercel.app/assets/img/og-preview.png">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23f2f1ed' stroke='%231b1b1b' stroke-opacity='0.25' stroke-width='1.5'/><g transform='translate(16 16) skewX(-10) translate(-16 -16)' fill='none' stroke='%23111111' stroke-width='2.35' stroke-linecap='round' stroke-linejoin='round'><path d='M3.2 21.4V12.1C3.2 10.8 4.1 10.2 5.4 10.2H7.2L10 15.9L12.8 10.2H14.6C15.9 10.2 16.8 10.8 16.8 12.1V21.4'/><path d='M28.6 10.4H22.8C20.9 10.4 20 11.3 20 12.8C20 14.3 20.9 15.2 22.8 15.2H26C27.9 15.2 28.8 16.2 28.8 18C28.8 19.9 27.8 21.1 25.8 21.1H19.8'/></g></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='glass' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23ffffff' stop-opacity='0.96'/><stop offset='52%25' stop-color='%23f5f4f0' stop-opacity='0.88'/><stop offset='100%25' stop-color='%23dfddd6' stop-opacity='0.92'/></linearGradient><linearGradient id='sheen' x1='0' y1='0' x2='0' y2='1'><stop offset='0%25' stop-color='%23ffffff' stop-opacity='0.95'/><stop offset='100%25' stop-color='%23ffffff' stop-opacity='0'/></linearGradient></defs><rect x='1' y='1' width='30' height='30' rx='8.5' fill='url(%23glass)' stroke='%23111111' stroke-opacity='0.22' stroke-width='1.1'/><rect x='2.2' y='2.2' width='27.6' height='12.5' rx='7.2' fill='url(%23sheen)'/><rect x='2' y='2' width='28' height='28' rx='7.6' fill='none' stroke='%23ffffff' stroke-opacity='0.95' stroke-width='1.1'/><g transform='translate(16 16) scale(0.76) skewX(-10) translate(-16 -16)' fill='none' stroke='%23111111' stroke-width='2.55' stroke-linecap='round' stroke-linejoin='round'><path d='M3.2 21.4V12.1C3.2 10.8 4.1 10.2 5.4 10.2H7.2L10 15.9L12.8 10.2H14.6C15.9 10.2 16.8 10.8 16.8 12.1V21.4'/><path d='M28.6 10.4H22.8C20.9 10.4 20 11.3 20 12.8C20 14.3 20.9 15.2 22.8 15.2H26C27.9 15.2 28.8 16.2 28.8 18C28.8 19.9 27.8 21.1 25.8 21.1H19.8'/></g></svg>">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <nav class="site-top-nav" aria-label="main">
-    <a href="#me">me</a>
-    <a href="#experience">experience</a>
-    <a href="#projects">projects</a>
-    <a href="#blog">blog</a>
+    <a href="#me" data-nav="me">me</a>
+    <a href="#projects" data-nav="projects">projects</a>
+    <a href="#experience" data-nav="experience">experience</a>
+    <a href="#blog" data-nav="blog">blog</a>
   </nav>
 
   <main class="page">
@@ -37,11 +40,11 @@
 
         <p class="hero-bio">studying <strong>mechatronics engineering</strong> @ <a class="uw-link" href="https://uwaterloo.ca/mechanical-mechatronics-engineering/" target="_blank" rel="noopener noreferrer"><img class="uw-icon" src="assets/img/logo-uw.png" alt="uwaterloo"><span class="uw">uwaterloo</span></a></p>
         <p class="hero-bio hero-bio-swap" id="hero-bio-swap">
-          <span id="bio-swap-text">i build robots, embedded hardware, and mechanical systems. interested in automation, robotics, and control — looking for engineering internships for summer '27.</span><button type="button" class="dino-btn" id="dancing-dino" aria-pressed="false" aria-label="toggle personal info" title="click for personal info"><img class="dancing-dino" src="assets/img/dino.png" alt="dancing dino"></button>
+          <span id="bio-swap-text">i build robots, embedded hardware, and mechanical systems. interested in automation, robotics, and control, and looking for engineering internships for summer '27.</span><button type="button" class="dino-btn" id="dancing-dino" aria-pressed="false" aria-label="toggle personal info" title="click for personal info"><img class="dancing-dino" src="assets/img/dino.png" alt="dancing dino"></button>
         </p>
 
         <p class="latest-build">
-          latest build <a href="#projects">chess-playing physical robot — controller-operated xy gantry robot for mte-100 ↗</a>
+          latest build <a href="#projects" data-nav="projects">chess-playing physical robot, a controller-operated xy gantry robot ↗</a>
         </p>
 
         <div class="me-actions">
@@ -63,7 +66,7 @@
             </a>
             <a class="icon-link icon-email" href="mailto:minningsong2008@gmail.com" aria-label="email" title="email">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M2 5.75A2.25 2.25 0 0 1 4.25 3.5h15.5A2.25 2.25 0 0 1 22 5.75v.45l-10 6.55-10-6.55v-.45zm0 2.55v9.95A2.25 2.25 0 0 0 4.25 20.5h15.5A2.25 2.25 0 0 0 22 18.25V8.3l-9.42 6.17a1.05 1.05 0 0 1-1.16 0L2 8.3z"></path>
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M4.5 4h15A2.5 2.5 0 0 1 22 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 17.5v-11A2.5 2.5 0 0 1 4.5 4Zm-.4 2.55 7.9 5.38 7.9-5.38a.9.9 0 0 0-.4-.1H4.5c-.14 0-.28.04-.4.1Zm15.9 2.02-6.98 4.75a1.8 1.8 0 0 1-2.04 0L4 8.57v8.93c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V8.57Z"></path>
               </svg>
             </a>
           </div>
@@ -71,120 +74,130 @@
         </div>
       </div>
 
-      <figure class="corner corner-me" data-ascii="spin" data-src="endurance" data-tol="0" data-cols="74" data-rows="38" aria-hidden="true">
+      <figure class="corner corner-me" data-ascii="spin" data-src="endurance" data-tol="0" data-cols="82" data-rows="42" aria-hidden="true">
         <pre></pre>
       </figure>
+
+      <a href="#projects" class="scroll-cue" id="scroll-cue" data-nav="projects" aria-label="scroll to projects">
+        <span>scroll</span>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M8 3v10"></path>
+          <path d="M4.5 9.5 8 13l3.5-3.5"></path>
+        </svg>
+      </a>
     </section>
 
-    <!-- ===================== experience ===================== -->
-    <section id="experience" class="section section-experience">
+    <!-- ===================== tabbed work section (projects / experience / blog) ===================== -->
+    <section id="work" class="section section-work">
       <div class="container">
-        <h2 class="section-heading">experience</h2>
-
-        <div class="timeline-wrap" id="timeline-wrap">
-          <div class="timeline-track">
-            <div class="timeline-line" aria-hidden="true"></div>
-            <ol class="timeline-list">
-              <li class="timeline-item">
-                <span class="timeline-dot" aria-hidden="true"></span>
-                <span class="timeline-badge"><img src="assets/img/logo-ayj.png" alt="a.y. jackson secondary school"></span>
-                <p class="timeline-date">2024 - 2026</p>
-                <h3 class="timeline-role">robotics team member</h3>
-                <p class="timeline-org">@ a.y. jackson secondary school</p>
-                <p class="timeline-desc">worked with team members in the design and assembly of competition robots for the first robotics competition.</p>
-              </li>
-
-              <li class="timeline-item">
-                <span class="timeline-dot" aria-hidden="true"></span>
-                <span class="timeline-badge"><img src="assets/img/logo-ayj.png" alt="a.y. jackson secondary school"></span>
-                <p class="timeline-date">2024 - 2026</p>
-                <h3 class="timeline-role">ai club executive</h3>
-                <p class="timeline-org">@ a.y. jackson secondary school</p>
-                <p class="timeline-desc">coordinated club events, workshops, and activities for students interested in artificial intelligence alongside fellow executives.</p>
-              </li>
-
-              <li class="timeline-item">
-                <span class="timeline-dot" aria-hidden="true"></span>
-                <span class="timeline-badge"><img src="assets/img/logo-tdsb.png" alt="toronto district school board"></span>
-                <p class="timeline-date">feb 2025 - jun 2025</p>
-                <h3 class="timeline-role">paid tutor</h3>
-                <p class="timeline-org">@ toronto district school board</p>
-                <p class="timeline-desc">provided one-on-one tutoring in mathematics and physics for secondary school students, adapting explanations to individual learning needs.</p>
-              </li>
-
-              <li class="timeline-item">
-                <span class="timeline-dot" aria-hidden="true"></span>
-                <span class="timeline-badge timeline-badge-sdm"><img src="assets/img/logo-sdm.png" alt="shoppers drug mart"></span>
-                <p class="timeline-date">sep 2024 - jan 2025</p>
-                <h3 class="timeline-role">pharmacy assistant (co-op)</h3>
-                <p class="timeline-org">@ shoppers drug mart</p>
-                <p class="timeline-desc">assisted pharmacists with medication preparation and dispensing, processed customer orders with pharmacy software, and managed inventory.</p>
-                <a class="timeline-lor" href="assets/files/sdm-lor.pdf" target="_blank" rel="noopener noreferrer">&gt; letter of recommendation</a>
-              </li>
-
-              <li class="timeline-item">
-                <span class="timeline-dot" aria-hidden="true"></span>
-                <span class="timeline-badge"><img src="assets/img/logo-toronto.png" alt="city of toronto"></span>
-                <p class="timeline-date">jul 2024 - aug 2024</p>
-                <h3 class="timeline-role">camp counselor</h3>
-                <p class="timeline-org">@ city of toronto</p>
-                <p class="timeline-desc">supervised children in a summer camp, ran daily recreational activities, and maintained a safe, organized environment alongside camp staff.</p>
-              </li>
-            </ol>
+        <div class="work-tabs-header">
+          <div class="section-tabs" role="tablist" aria-label="portfolio sections">
+            <button type="button" class="tab active" role="tab" id="tab-projects" data-tab="projects" aria-selected="true" aria-controls="panel-projects">projects</button>
+            <button type="button" class="tab" role="tab" id="tab-experience" data-tab="experience" aria-selected="false" aria-controls="panel-experience">experience</button>
+            <button type="button" class="tab" role="tab" id="tab-blog" data-tab="blog" aria-selected="false" aria-controls="panel-blog">blog</button>
           </div>
-        </div>
-      </div>
-
-      <figure class="corner corner-torus" data-ascii="torus" data-cols="48" data-rows="20" aria-hidden="true">
-        <pre></pre>
-      </figure>
-    </section>
-
-    <!-- ===================== projects ===================== -->
-    <section id="projects" class="section section-projects">
-      <div class="container container-wide">
-        <div class="projects-header-row">
-          <div class="projects-title-group">
-            <h2 class="section-heading">projects</h2>
-            <span class="projects-hint">(scroll for more projects)</span>
-          </div>
-          <figure class="corner corner-inline corner-projects" data-ascii="sway" data-src="racket" data-tone="contrast" data-tol="10" data-cols="52" data-rows="20" aria-hidden="true">
+          <figure class="corner corner-inline corner-work active" data-tab-ascii="projects" data-ascii="sway" data-src="racket" data-tone="contrast" data-tol="10" data-cols="46" data-rows="18" aria-hidden="true">
+            <pre></pre>
+          </figure>
+          <figure class="corner corner-inline corner-work" data-tab-ascii="experience" data-ascii="torus" data-cols="44" data-rows="18" aria-hidden="true">
+            <pre></pre>
+          </figure>
+          <figure class="corner corner-inline corner-work" data-tab-ascii="blog" data-ascii="gear" data-cols="46" data-rows="18" aria-hidden="true">
             <pre></pre>
           </figure>
         </div>
 
-        <div class="projects-columns">
-          <div class="projects-col">
-            <p class="projects-col-label">highlighted</p>
-            <div class="projects-viewport">
-              <div class="projects-fade projects-fade-top" aria-hidden="true"></div>
-              <div class="projects-fade projects-fade-bottom" aria-hidden="true"></div>
-              <ul class="projects-list" id="projects-highlighted"></ul>
-            </div>
-          </div>
+        <!-- projects panel (default open) -->
+        <div class="tab-panel active" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects">
+          <div class="work-grid" id="work-grid"></div>
+        </div>
 
-          <div class="projects-col">
-            <p class="projects-col-label">other assorted</p>
-            <div class="projects-viewport">
-              <div class="projects-fade projects-fade-top" aria-hidden="true"></div>
-              <div class="projects-fade projects-fade-bottom" aria-hidden="true"></div>
-              <ul class="projects-list" id="projects-assorted"></ul>
-            </div>
+        <!-- experience panel (vertical timeline) -->
+        <div class="tab-panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience">
+          <div class="v-timeline">
+            <article class="v-entry current stagger-item">
+              <div class="v-date">
+                2024 - 2026
+                <span class="v-loc">toronto, on</span>
+              </div>
+              <div class="v-body">
+                <div class="v-role-row">
+                  <span class="v-logo"><img src="assets/img/logo-ayj.png" alt="a.y. jackson secondary school"></span>
+                  <h3 class="v-role">robotics team member</h3>
+                </div>
+                <p class="v-org">a.y. jackson secondary school</p>
+                <p class="v-desc">worked with team members in the design and assembly of competition robots for the first robotics competition.</p>
+              </div>
+            </article>
+
+            <article class="v-entry stagger-item">
+              <div class="v-date">
+                2024 - 2026
+                <span class="v-loc">toronto, on</span>
+              </div>
+              <div class="v-body">
+                <div class="v-role-row">
+                  <span class="v-logo"><img src="assets/img/logo-ayj.png" alt="a.y. jackson secondary school"></span>
+                  <h3 class="v-role">ai club executive</h3>
+                </div>
+                <p class="v-org">a.y. jackson secondary school</p>
+                <p class="v-desc">coordinated club events, workshops, and activities for students interested in artificial intelligence alongside fellow executives.</p>
+              </div>
+            </article>
+
+            <article class="v-entry stagger-item">
+              <div class="v-date">
+                feb 2025 - jun 2025
+                <span class="v-loc">toronto, on</span>
+              </div>
+              <div class="v-body">
+                <div class="v-role-row">
+                  <span class="v-logo"><img src="assets/img/logo-tdsb.png" alt="toronto district school board"></span>
+                  <h3 class="v-role">paid tutor</h3>
+                </div>
+                <p class="v-org">toronto district school board</p>
+                <p class="v-desc">provided one-on-one tutoring in mathematics and physics for secondary school students, adapting explanations to individual learning needs.</p>
+              </div>
+            </article>
+
+            <article class="v-entry stagger-item">
+              <div class="v-date">
+                sep 2024 - jan 2025
+                <span class="v-loc">toronto, on</span>
+              </div>
+              <div class="v-body">
+                <div class="v-role-row">
+                  <span class="v-logo v-logo-sdm"><img src="assets/img/logo-sdm.png" alt="shoppers drug mart"></span>
+                  <h3 class="v-role">pharmacy assistant (co-op)</h3>
+                </div>
+                <p class="v-org">shoppers drug mart</p>
+                <p class="v-desc">assisted pharmacists with medication preparation and dispensing, processed customer orders with pharmacy software, and managed inventory.</p>
+                <a class="v-lor" href="assets/files/sdm-lor.pdf" target="_blank" rel="noopener noreferrer">&gt; letter of recommendation</a>
+              </div>
+            </article>
+
+            <article class="v-entry stagger-item">
+              <div class="v-date">
+                jul 2024 - aug 2024
+                <span class="v-loc">toronto, on</span>
+              </div>
+              <div class="v-body">
+                <div class="v-role-row">
+                  <span class="v-logo"><img src="assets/img/logo-toronto.png" alt="city of toronto"></span>
+                  <h3 class="v-role">camp counselor</h3>
+                </div>
+                <p class="v-org">city of toronto</p>
+                <p class="v-desc">supervised children in a summer camp, ran daily recreational activities, and maintained a safe, organized environment alongside camp staff.</p>
+              </div>
+            </article>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- ===================== blog ===================== -->
-    <section id="blog" class="section section-blog">
-      <div class="container">
-        <h2 class="section-heading">blog</h2>
-        <p class="blog-soon">coming soon.</p>
+        <!-- blog panel -->
+        <div class="tab-panel" id="panel-blog" role="tabpanel" aria-labelledby="tab-blog">
+          <p class="blog-soon stagger-item">coming soon.</p>
+        </div>
       </div>
-
-      <figure class="corner" data-ascii="gear" data-cols="66" data-rows="34" aria-hidden="true">
-        <pre></pre>
-      </figure>
     </section>
 
     <!-- ===================== footer ===================== -->
@@ -192,7 +205,7 @@
       <div class="container">
         <div class="footer-inner">
           <div class="footer-left">
-            <p class="footer-credit">built by minning song &nbsp;/&nbsp; 2026</p>
+            <p class="footer-credit">&copy; 2026 minning song</p>
             <p class="footer-sub">based in toronto + waterloo &nbsp;/&nbsp; engineers reach out!</p>
             <div class="footer-socials">
               <a class="icon-link icon-github" href="https://github.com/minningsong" target="_blank" rel="noopener noreferrer" aria-label="github" title="github">
@@ -212,7 +225,7 @@
               </a>
               <a class="icon-link icon-email" href="mailto:minningsong2008@gmail.com" aria-label="email" title="email">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M2 5.75A2.25 2.25 0 0 1 4.25 3.5h15.5A2.25 2.25 0 0 1 22 5.75v.45l-10 6.55-10-6.55v-.45zm0 2.55v9.95A2.25 2.25 0 0 0 4.25 20.5h15.5A2.25 2.25 0 0 0 22 18.25V8.3l-9.42 6.17a1.05 1.05 0 0 1-1.16 0L2 8.3z"></path>
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M4.5 4h15A2.5 2.5 0 0 1 22 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 17.5v-11A2.5 2.5 0 0 1 4.5 4Zm-.4 2.55 7.9 5.38 7.9-5.38a.9.9 0 0 0-.4-.1H4.5c-.14 0-.28.04-.4.1Zm15.9 2.02-6.98 4.75a1.8 1.8 0 0 1-2.04 0L4 8.57v8.93c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V8.57Z"></path>
                 </svg>
               </a>
             </div>
@@ -220,8 +233,7 @@
 
           <div class="footer-emblem" aria-label="minning song emblem">
             <svg viewBox="0 0 32 32" role="img" aria-hidden="true">
-              <rect width="32" height="32" rx="6" fill="#f2f1ed" stroke="#1b1b1b" stroke-opacity="0.25" stroke-width="1.4"></rect>
-              <g transform="translate(16 16) skewX(-10) translate(-16 -16)" fill="none" stroke="#111111" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+              <g transform="translate(16 16) scale(0.76) skewX(-10) translate(-16 -16)" fill="none" stroke="#111111" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M3.2 21.4V12.1C3.2 10.8 4.1 10.2 5.4 10.2H7.2L10 15.9L12.8 10.2H14.6C15.9 10.2 16.8 10.8 16.8 12.1V21.4"></path>
                 <path d="M28.6 10.4H22.8C20.9 10.4 20 11.3 20 12.8C20 14.3 20.9 15.2 22.8 15.2H26C27.9 15.2 28.8 16.2 28.8 18C28.8 19.9 27.8 21.1 25.8 21.1H19.8"></path>
               </g>

@@ -1,12 +1,10 @@
 /* ==========================================================
-   projects data — split into highlighted & other assorted
-   (videos are automatically shown first inside the modal)
+   projects data (videos are shown first inside the modal)
    ========================================================== */
 const PROJECTS = [
-  /* ---------- highlighted ---------- */
   {
     id: "chess-robot",
-    group: "highlighted",
+    year: "2026",
     title: "chess-playing physical robot",
     stack: "c++ / vex robotics / solidworks / 3d printing / vscode",
     thumb: "assets/img/chess-topdown.jpg",
@@ -15,7 +13,7 @@ const PROJECTS = [
     bullets: [
       { text: "joysticks pick start and end squares, with buttons to declare captures and confirm moves, while the vex brain runs the clock and an led shows whose turn it is" },
       { text: "uses 2 motors for the xy gantry and 2 for the claw, along with encoders, a distance sensor, and a bumper switch for homing and turn timing" },
-      { text: "went through 3 mechanical iterations in solidworks — fixed rod binding and track wobble by leaving one rack side unconstrained and adding bearings" },
+      { text: "went through 3 mechanical iterations in solidworks, fixing rod binding and track wobble by leaving one rack side unconstrained and adding bearings" },
       { text: "switched to absolute positioning with closed-loop encoder control, plus out-of-bounds recovery and emergency shutdown in c++", sub: true }
     ],
     links: [],
@@ -29,7 +27,7 @@ const PROJECTS = [
   },
   {
     id: "dinobot",
-    group: "highlighted",
+    year: "2026",
     title: "dinobot",
     stack: "c++ / arduino / servo / photoresistor / tinkercad",
     thumb: "assets/img/dino-2.jpg",
@@ -57,7 +55,7 @@ const PROJECTS = [
   },
   {
     id: "proximity-alarm",
-    group: "highlighted",
+    year: "2026",
     title: "proximity alarm",
     stack: "c++ / arduino / hc-sr04 / 16x2 lcd / piezo / tinkercad",
     thumb: "assets/img/prox-2.jpg",
@@ -74,21 +72,19 @@ const PROJECTS = [
       { label: "bom (.csv)", href: "assets/files/proximity-alarm-bom.csv", download: true }
     ],
     media: [
-      { type: "video", src: "assets/video/prox-demo-1.mp4", caption: "demo — beeping speeds up" },
-      { type: "video", src: "assets/video/prox-demo-2.mp4", caption: "demo — distance response" },
-      { type: "video", src: "assets/video/prox-demo-3.mp4", caption: "demo — sheet of paper obstacle" },
-      { type: "video", src: "assets/video/prox-demo-4.mp4", caption: "demo — close range alert" },
+      { type: "video", src: "assets/video/prox-demo-1.mp4", caption: "demo: beeping speeds up" },
+      { type: "video", src: "assets/video/prox-demo-2.mp4", caption: "demo: distance response" },
+      { type: "video", src: "assets/video/prox-demo-3.mp4", caption: "demo: sheet of paper obstacle" },
+      { type: "video", src: "assets/video/prox-demo-4.mp4", caption: "demo: close range alert" },
       { type: "image", src: "assets/img/prox-2.jpg", caption: "reading 55 cm" },
       { type: "image", src: "assets/img/prox-1.jpg", caption: "top-down wiring" },
       { type: "image", src: "assets/img/prox-3.jpg", caption: "lcd close-up" },
       { type: "image", src: "assets/img/prox-tinkercad.png", caption: "tinkercad circuit", light: true }
     ]
   },
-
-  /* ---------- other assorted ---------- */
   {
     id: "arduino-speaker-box",
-    group: "assorted",
+    year: "2026",
     title: "arduino speaker box",
     stack: "c++ / arduino ide / arduino uno / autocad / sketchup / audacity 4.0",
     thumb: "assets/img/speaker-box.jpg",
@@ -108,7 +104,7 @@ const PROJECTS = [
   },
   {
     id: "vex-drifter",
-    group: "assorted",
+    year: "2026",
     title: "vex iq drifter robot",
     stack: "c++ / vex robotics / vex iq / optical & bumper sensors",
     thumb: "assets/img/drifter-front.jpg",
@@ -121,13 +117,13 @@ const PROJECTS = [
     ],
     links: [],
     media: [
-      { type: "image", src: "assets/img/drifter-front.jpg", caption: "front view — bumper bar, distance sensor & omni rear wheels" },
-      { type: "image", src: "assets/img/drifter-top.jpg", caption: "top-down view — vex iq brain, sensors & wiring" }
+      { type: "image", src: "assets/img/drifter-front.jpg", caption: "front view: bumper bar, distance sensor & omni rear wheels" },
+      { type: "image", src: "assets/img/drifter-top.jpg", caption: "top-down view: vex iq brain, sensors & wiring" }
     ]
   },
   {
     id: "keychain",
-    group: "assorted",
+    year: "2026",
     title: "machined keychain",
     stack: "solidworks / lathe / mill / bandsaw / drill press / machine shop",
     thumb: "assets/img/keychain-assembled.jpg",
@@ -150,7 +146,7 @@ const PROJECTS = [
   },
   {
     id: "vex-pong-game",
-    group: "assorted",
+    year: "2026",
     title: "vex pong game",
     stack: "c++ / arduino ide / arduino nano / git / lcd / breadboard / circuitry",
     thumb: "",
@@ -169,7 +165,7 @@ const PROJECTS = [
   },
   {
     id: "pinball-machine",
-    group: "assorted",
+    year: "2026",
     title: "pinball machine",
     stack: "autocad / sketchup / circuitry / prototyping",
     thumb: "assets/img/pinball-cabinet.jpg",
@@ -189,7 +185,7 @@ const PROJECTS = [
   },
   {
     id: "marble-launcher",
-    group: "assorted",
+    year: "2025",
     title: "marble launcher",
     stack: "autocad / sketchup / prototyping / woodworking",
     thumb: "assets/img/marble-side.jpg",
@@ -202,13 +198,13 @@ const PROJECTS = [
     ],
     links: [],
     media: [
-      { type: "image", src: "assets/img/marble-side.jpg", caption: "side view — adjustable stop-rod holes & arm" },
-      { type: "image", src: "assets/img/marble-front.jpg", caption: "front view — frame brackets & elastic drive" }
+      { type: "image", src: "assets/img/marble-side.jpg", caption: "side view: adjustable stop-rod holes & arm" },
+      { type: "image", src: "assets/img/marble-front.jpg", caption: "front view: frame brackets & elastic drive" }
     ]
   },
   {
     id: "popsicle-bridge",
-    group: "assorted",
+    year: "2025",
     title: "popsicle bridge",
     stack: "autocad / sketchup / structural design",
     thumb: "assets/img/bridge-loadtest.jpg",
@@ -328,139 +324,178 @@ function initDinoToggle() {
 }
 
 /* ==========================================================
-   experience timeline conditional left + right edge fade
+   accelerating smooth scroll + tabbed projects / experience / blog
    ========================================================== */
-function initTimelineFade() {
-  const wrap = document.getElementById("timeline-wrap");
-  if (!wrap) return;
+let activeScrollRaf = 0;
 
-  const update = () => {
-    const maxScroll = Math.max(0, wrap.scrollWidth - wrap.clientWidth);
-    const hasLeft = wrap.scrollLeft > 4;
-    const hasRight = wrap.scrollLeft < maxScroll - 4;
-    wrap.style.setProperty("--fade-l", hasLeft ? "7%" : "0%");
-    wrap.style.setProperty("--fade-r", hasRight ? "90%" : "100%");
+function smoothScrollToY(targetY, duration = 700) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    window.scrollTo(0, targetY);
+    return;
+  }
+  if (activeScrollRaf) cancelAnimationFrame(activeScrollRaf);
+  const startY = window.scrollY;
+  const diff = targetY - startY;
+  if (Math.abs(diff) < 2) return;
+
+  const t0 = performance.now();
+  // easeInOutQuart: gentle acceleration then smooth settle
+  const ease = (p) => (p < 0.5 ? 8 * p * p * p * p : 1 - Math.pow(-2 * p + 2, 4) / 2);
+
+  const step = (now) => {
+    const p = Math.min(1, (now - t0) / duration);
+    window.scrollTo(0, startY + diff * ease(p));
+    if (p < 1) {
+      activeScrollRaf = requestAnimationFrame(step);
+    } else {
+      activeScrollRaf = 0;
+    }
   };
-
-  wrap.addEventListener("scroll", update, { passive: true });
-  wrap.addEventListener("wheel", (e) => {
-    if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
-    e.preventDefault();
-    wrap.scrollLeft += e.deltaY;
-  }, { passive: false });
-  addEventListener("resize", update, { passive: true });
-  update();
+  activeScrollRaf = requestAnimationFrame(step);
 }
 
-/* ==========================================================
-   dual projects lists + scroll blur (only blurs when scrolled!)
-   ========================================================== */
-function bindProjectList(listEl, groupName) {
-  if (!listEl) return;
-  const items = PROJECTS
-    .map((p, idx) => ({ p, idx }))
-    .filter(({ p }) => p.group === groupName);
+function animatePanelItems(panel) {
+  if (!panel) return;
+  const items = [...panel.querySelectorAll(".stagger-item")];
+  items.forEach((el, idx) => {
+    el.style.setProperty("--i", idx);
+    el.classList.remove("in");
+  });
+  // force reflow so repeated tab clicks always replay the fade-in stagger cleanly
+  void panel.offsetWidth;
+  items.forEach((el) => el.classList.add("in"));
+}
 
-  listEl.innerHTML = items.map(({ p, idx }) => `
-    <li class="project-card" data-project-idx="${idx}">
-      <div class="project-card-inner">
-        <div class="project-thumb">
-          ${p.thumb
-            ? `<img src="${p.thumb}" alt="${p.title}" loading="lazy">`
-            : p.videoThumb
-              ? `<video src="${p.videoThumb}#t=0.5" muted playsinline preload="metadata"></video>`
-              : `<span class="project-thumb-placeholder">soon</span>`}
-        </div>
-        <div class="project-meta">
-          <h3 class="project-title">${p.title}</h3>
-          <p class="project-stack">${p.stack}</p>
-          <p class="project-summary">${p.summary}</p>
-          <button type="button" class="project-view-btn" data-open-project="${idx}">view project</button>
-        </div>
-      </div>
-    </li>
-  `).join("");
+function switchTab(tabName, { updateHash = false } = {}) {
+  const tabs = [...document.querySelectorAll(".section-tabs .tab")];
+  const panels = [...document.querySelectorAll(".tab-panel")];
+  const asciis = [...document.querySelectorAll("[data-tab-ascii]")];
 
-  const viewport = listEl.closest(".projects-viewport");
-  const topFade = viewport?.querySelector(".projects-fade-top");
-  const bottomFade = viewport?.querySelector(".projects-fade-bottom");
-  const cards = [...listEl.querySelectorAll(".project-card")];
-  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  tabs.forEach((t) => {
+    const on = t.dataset.tab === tabName;
+    t.classList.toggle("active", on);
+    t.setAttribute("aria-selected", String(on));
+  });
 
-  function updateEffects() {
-    const scrollTop = listEl.scrollTop;
-    const maxScroll = Math.max(0, listEl.scrollHeight - listEl.clientHeight);
-    const scrolledDown = scrollTop > 4;
+  let activePanel = null;
+  panels.forEach((p) => {
+    const on = p.id === `panel-${tabName}`;
+    p.classList.toggle("active", on);
+    if (on) activePanel = p;
+  });
 
-    topFade?.classList.toggle("active", scrolledDown);
-    bottomFade?.classList.toggle("hidden", maxScroll <= 4 || scrollTop >= maxScroll - 6);
+  asciis.forEach((fig) => {
+    fig.classList.toggle("active", fig.dataset.tabAscii === tabName);
+  });
 
-    if (reduced) return;
+  if (activePanel) animatePanelItems(activePanel);
+  if (updateHash) history.replaceState(null, "", `#${tabName}`);
+}
 
-    const listRect = listEl.getBoundingClientRect();
-    const centerY = listRect.top + listRect.height * 0.5;
-    const halfH = listRect.height * 0.5 || 1;
+function renderProjectsGrid() {
+  const grid = document.getElementById("work-grid");
+  if (!grid) return;
 
-    cards.forEach((card) => {
-      const r = card.getBoundingClientRect();
-      const cardCenter = r.top + r.height * 0.5;
-      const distNorm = Math.max(-1, Math.min(1, (cardCenter - centerY) / halfH));
-      const absNorm = Math.abs(distNorm);
-
-      // keep top card crisp when not scrolled
-      let blurPx = 0;
-      let opacity = 1;
-      let scale = 1 - absNorm * 0.022;
-      let rotateX = -distNorm * 1.6;
-      let translateZ = (1 - absNorm) * 8;
-
-      if (scrolledDown) {
-        // gentle blur + fade only as card crosses the top cut edge
-        const topDist = r.top - listRect.top;
-        const cutZone = 46;
-        if (topDist < cutZone) {
-          const t = Math.max(0, Math.min(1, (cutZone - topDist) / (cutZone + 40)));
-          blurPx = t * 1.8;
-          opacity = Math.max(0.52, 1 - t * 0.42);
-        }
+  grid.innerHTML = PROJECTS.map((p, idx) => {
+    const firstVideo = (p.media || []).find((m) => m.type === "video");
+    let mediaHtml = "";
+    if (p.thumb) {
+      mediaHtml = `<img src="${p.thumb}" alt="${p.title}" loading="lazy">`;
+      if (firstVideo) {
+        mediaHtml += `<video class="work-hover-video" src="${firstVideo.src}" muted loop playsinline preload="auto"></video>`;
       }
+    } else if (firstVideo || p.videoThumb) {
+      const src = firstVideo ? firstVideo.src : p.videoThumb;
+      mediaHtml = `<video class="work-solo-video" src="${src}#t=0.5" muted loop playsinline preload="auto"></video>`;
+    }
 
-      // subtle bottom fade for cards below the fold
-      const bottomDist = listRect.bottom - r.bottom;
-      if (bottomDist < 0 && maxScroll > 4) {
-        const bt = Math.max(0, Math.min(1, -bottomDist / 110));
-        opacity = Math.min(opacity, Math.max(0.62, 1 - bt * 0.28));
+    return `
+      <button type="button" class="work-card stagger-item" data-open-project="${idx}">
+        <div class="work-media">${mediaHtml}</div>
+        <h3 class="work-card-title">${p.title}<span class="work-year">${p.year}</span></h3>
+        <p class="work-card-desc">${p.summary}</p>
+      </button>
+    `;
+  }).join("");
+
+  // instant video preview on hover for projects with videos
+  grid.querySelectorAll(".work-card").forEach((card) => {
+    const hoverVid = card.querySelector(".work-hover-video");
+    const soloVid = card.querySelector(".work-solo-video");
+    const vid = hoverVid || soloVid;
+    if (!vid) return;
+
+    card.addEventListener("mouseenter", () => {
+      card.classList.add("playing");
+      if (hoverVid && vid.readyState >= 1) {
+        // start cleanly from beginning if paused at end
+        if (vid.ended) vid.currentTime = 0;
       }
-
-      card.style.transform = `translateZ(${translateZ.toFixed(1)}px) rotateX(${rotateX.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
-      card.style.opacity = opacity.toFixed(3);
-      card.style.filter = blurPx > 0.08 ? `blur(${blurPx.toFixed(2)}px)` : "";
+      vid.play().catch(() => {});
     });
-  }
 
-  let raf = 0;
-  const schedule = () => {
-    if (raf) return;
-    raf = requestAnimationFrame(() => {
-      raf = 0;
-      updateEffects();
+    card.addEventListener("mouseleave", () => {
+      card.classList.remove("playing");
+      vid.pause();
+      if (hoverVid) {
+        vid.currentTime = 0;
+      }
     });
-  };
+  });
 
-  listEl.addEventListener("scroll", schedule, { passive: true });
-  addEventListener("resize", schedule, { passive: true });
-  updateEffects();
-
-  listEl.addEventListener("click", (e) => {
+  grid.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-open-project]");
     if (!btn) return;
     openProjectModal(PROJECTS[+btn.dataset.openProject]);
   });
 }
 
-function renderProjects() {
-  bindProjectList(document.getElementById("projects-highlighted"), "highlighted");
-  bindProjectList(document.getElementById("projects-assorted"), "assorted");
+function initTabsAndNav() {
+  const workSection = document.getElementById("work");
+  const tabs = [...document.querySelectorAll(".section-tabs .tab")];
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      switchTab(tab.dataset.tab, { updateHash: true });
+    });
+  });
+
+  // top nav & latest build links: smooth accelerating scroll + auto-open tab
+  document.querySelectorAll("[data-nav]").forEach((link) => {
+    link.addEventListener("click", (e) => {
+      const target = link.dataset.nav;
+      e.preventDefault();
+      if (target === "me") {
+        history.replaceState(null, "", "#me");
+        smoothScrollToY(0);
+      } else {
+        switchTab(target, { updateHash: true });
+        if (workSection) {
+          const y = workSection.getBoundingClientRect().top + window.scrollY;
+          smoothScrollToY(y);
+        }
+      }
+    });
+  });
+
+  // initial tab from hash (defaults to projects)
+  const initialHash = location.hash.slice(1);
+  const initialTab = ["projects", "experience", "blog"].includes(initialHash) ? initialHash : "projects";
+  switchTab(initialTab);
+
+  // replay stagger cleanly when first scrolling down into #work
+  if ("IntersectionObserver" in window && workSection) {
+    let seen = false;
+    const io = new IntersectionObserver((entries) => {
+      if (entries[0]?.isIntersecting && !seen) {
+        seen = true;
+        const activePanel = workSection.querySelector(".tab-panel.active");
+        if (activePanel) animatePanelItems(activePanel);
+        io.disconnect();
+      }
+    }, { threshold: 0.08 });
+    io.observe(workSection);
+  }
 }
 
 /* ==========================================================
@@ -585,7 +620,7 @@ function initModal() {
 }
 
 /* ==========================================================
-   ASCII corner art (one per section, animates while visible)
+   ASCII corner art (animates while visible)
    ========================================================== */
 const RAMP = " .,-~:;=!*#$@";
 
@@ -663,7 +698,7 @@ function torusPoints() {
   return new Float32Array(pts);
 }
 
-function loadMaskedImage(src, { size = 220, bgTol = 26 } = {}) {
+function loadMaskedImage(src, { size = 260, bgTol = 26 } = {}) {
   return new Promise((resolve) => {
     const img = new Image();
     img.onload = () => {
@@ -757,7 +792,8 @@ async function initAscii() {
       draw = (t) => { pre.textContent = render3D(pts, cols, rows, 0.6 + t * 0.45, t * 0.32, 1.35, 0); };
     } else {
       const key = fig.dataset.src;
-      const src = await loadMaskedImage((typeof ASCII_SRC !== "undefined" && ASCII_SRC[key]) || key, { bgTol: +fig.dataset.tol || 26 });
+      const bgTol = fig.dataset.tol !== undefined ? +fig.dataset.tol : 26;
+      const src = await loadMaskedImage((typeof ASCII_SRC !== "undefined" && ASCII_SRC[key]) || key, { bgTol });
       const tone = fig.dataset.tone || "light";
       draw = kind === "spin"
         ? (t) => { pre.textContent = imageAscii(src, cols, rows, t * 0.5, { tone }); }
@@ -785,9 +821,23 @@ async function initAscii() {
     if (document.hidden) return;
     const t = (performance.now() - t0) / 1000;
     items.forEach((it) => {
-      if (it.visible) it.draw(t);
+      if (it.visible && (!it.fig.dataset.tabAscii || it.fig.classList.contains("active"))) {
+        it.draw(t);
+      }
     });
   }, 48);
+}
+
+function initScrollCue() {
+  const cue = document.getElementById("scroll-cue");
+  if (!cue) return;
+
+  const update = () => {
+    cue.classList.toggle("hidden", window.scrollY > 36);
+  };
+
+  addEventListener("scroll", update, { passive: true });
+  update();
 }
 
 /* ==========================================================
@@ -795,7 +845,8 @@ async function initAscii() {
    ========================================================== */
 initNameGlitch();
 initDinoToggle();
-initTimelineFade();
-renderProjects();
+renderProjectsGrid();
+initTabsAndNav();
+initScrollCue();
 initModal();
 initAscii();
