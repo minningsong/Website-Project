@@ -8,7 +8,7 @@ const PROJECTS = [
     title: "chess-playing physical robot",
     stack: "c++ / vex robotics / solidworks / 3d printing / vscode",
     thumb: "assets/img/chess-topdown.jpg",
-    summary: "xy gantry robot that plays physical chess. one player moves pieces by hand; the other inputs moves with a vex controller.",
+    summary: "a physical robot that plays chess using an <strong>xy gantry</strong> to reach any square, paired with a <strong>rack-and-pinion claw</strong> that lifts, opens, and closes to move pieces.",
     intro: "chess-playing robot that uses an xy gantry system built with 4 vex motors, solidworks-modeled parts, 3d-printed hardware, and a silicone-backed gripper. one player makes a move, the other uses a controller to make theirs.",
     bullets: [
       { text: "joysticks pick start and end squares, with buttons to declare captures and confirm moves, while the vex brain runs the clock and an led shows whose turn it is" },
@@ -31,7 +31,7 @@ const PROJECTS = [
     title: "dinobot",
     stack: "c++ / arduino / servo / photoresistor / tinkercad",
     thumb: "assets/img/dino-2.jpg",
-    summary: "arduino bot that plays the chrome dino game using a photoresistor on the screen and a servo over the spacebar. high score: 623.",
+    summary: "arduino bot that plays the chrome dino game using a <strong>photoresistor</strong> on the screen and a <strong>micro servo</strong> over the spacebar. <strong>high score: 7632</strong>.",
     intro: "arduino uno wired to a photoresistor taped to the laptop screen and a micro servo taped over the spacebar.",
     bullets: [
       { text: "when a cactus passes the sensor, the light reading spikes past a threshold calibrated in the serial monitor" },
@@ -50,7 +50,7 @@ const PROJECTS = [
       { type: "image", src: "assets/img/dino-1.jpg", caption: "servo taped over the spacebar" },
       { type: "image", src: "assets/img/dino-tinkercad.png", caption: "tinkercad circuit", light: true },
       { type: "image", src: "assets/img/dino-sensor.png", caption: "photoresistor calibration readings" },
-      { type: "image", src: "assets/img/dino-game.png", caption: "high score 623", light: true }
+      { type: "image", src: "assets/img/dino-game.png", caption: "high score 7632", light: true }
     ]
   },
   {
@@ -59,7 +59,7 @@ const PROJECTS = [
     title: "proximity alarm",
     stack: "c++ / arduino / hc-sr04 / 16x2 lcd / piezo / tinkercad",
     thumb: "assets/img/prox-2.jpg",
-    summary: "arduino parking sensor that shows live distance in cm on a 16x2 lcd and beeps faster as objects get closer.",
+    summary: "a proximity alarm using <strong>ultrasonic waves</strong> that displays live distance in cm on a <strong>16x2 lcd</strong> and <strong>beeps faster</strong> as objects get closer.",
     intro: "breadboard distance alert built with an hc-sr04 ultrasonic sensor, 16x2 lcd, and piezo buzzer.",
     bullets: [
       { text: "reads distance in cm from ultrasonic pulse time-of-flight and prints it live on a 16x2 lcd" },
@@ -88,7 +88,7 @@ const PROJECTS = [
     title: "arduino speaker box",
     stack: "c++ / arduino ide / arduino uno / autocad / sketchup / audacity 4.0",
     thumb: "assets/img/speaker-box.jpg",
-    summary: "goose-themed horn speaker box wired to an arduino and breadboard amplifier, playing custom audio clips edited in audacity.",
+    summary: "a goose-themed horn wired to an <strong>arduino</strong> and <strong>speaker</strong> that amplifies sound and plays custom audio edited in <strong>audacity</strong>.",
     intro: "tapered cardboard horn enclosure with a breadboard audio amplifier and microcontroller mounted on top.",
     bullets: [
       { text: "modeled the horn enclosure and panel cutouts in autocad and sketchup" },
@@ -108,7 +108,7 @@ const PROJECTS = [
     title: "vex iq drifter robot",
     stack: "c++ / vex robotics / vex iq / optical & bumper sensors",
     thumb: "assets/img/drifter-front.jpg",
-    summary: "vex iq drifter with rear omni wheels that stops on detecting blue to run preset turns, drives, and screen messages.",
+    summary: "programmed a <strong>vex iq drifter</strong> in <strong>c++</strong> to react to <strong>color detection</strong> with preset turns, timed movement, and brain screen messages.",
     intro: "vex iq robot pairing front grip wheels with rear omni wheels, programmed in c++ with optical, distance, and bumper sensors.",
     bullets: [
       { text: "stops when the color sensor sees blue, then runs programmed moves like fixed-angle turns, set-distance drives, and brain screen messages" },
@@ -127,7 +127,7 @@ const PROJECTS = [
     title: "machined keychain",
     stack: "solidworks / lathe / mill / bandsaw / drill press / machine shop",
     thumb: "assets/img/keychain-assembled.jpg",
-    summary: "aluminum fidget-gear keychain modeled in solidworks and machined from stock on the lathe, mill, bandsaw, and drill press.",
+    summary: "aluminum <strong>fidget-gear keychain</strong> modeled in <strong>solidworks</strong> and machined from stock on the <strong>lathe, mill, bandsaw, and drill press</strong>.",
     intro: "custom aluminum keychain built from raw bar stock with a 3d-printed gear inside.",
     bullets: [
       { text: "cut aluminum stock on the bandsaw and turned the cylindrical clevis on the manual lathe" },
@@ -145,17 +145,17 @@ const PROJECTS = [
     ]
   },
   {
-    id: "vex-pong-game",
+    id: "arduino-pong-game",
     year: "2026",
-    title: "vex pong game",
-    stack: "c++ / arduino ide / arduino nano / git / lcd / breadboard / circuitry",
+    title: "arduino pong game",
+    stack: "c++ / arduino ide / arduino uno / git / lcd / breadboard / circuitry",
     thumb: "",
     videoThumb: "assets/video/pong-demo.mp4",
-    summary: "breadboard ping pong game running on an arduino nano and lcd screen, written in c++.",
-    intro: "playable lcd ping pong game wired on a breadboard with an arduino nano.",
+    summary: "playable breadboard ping pong game built with an <strong>arduino uno</strong>, <strong>lcd screen</strong>, and <strong>c++</strong> in <strong>arduino ide</strong>.",
+    intro: "playable lcd ping pong game wired on a breadboard with an arduino uno.",
     bullets: [
-      { text: "wired the arduino nano, lcd display, and paddle controls on a breadboard" },
-      { text: "wrote the ball movement, paddle collisions, score tracking, and screen updates in c++ (arduino ide)" },
+      { text: "wired the arduino uno, lcd display, and paddle controls on a breadboard" },
+      { text: "wrote the ball movement, paddle collisions, score tracking, and screen updates in c++ using arduino ide" },
       { text: "tracked code changes and bug fixes with git" }
     ],
     links: [],
@@ -169,7 +169,7 @@ const PROJECTS = [
     title: "pinball machine",
     stack: "autocad / sketchup / circuitry / prototyping",
     thumb: "assets/img/pinball-cabinet.jpg",
-    summary: "tabletop cardboard pinball machine drafted in autocad and sketchup with mechanical flippers and custom switch circuitry.",
+    summary: "tabletop cardboard pinball machine drafted in <strong>autocad</strong> and <strong>sketchup</strong> with <strong>mechanical flippers</strong> and custom <strong>switch circuitry</strong>.",
     intro: "tabletop pinball machine built from layered cardboard with wired targets and a ball return tray.",
     bullets: [
       { text: "drafted playfield dimensions and cut sheets in autocad and modeled the cabinet in sketchup" },
@@ -189,7 +189,7 @@ const PROJECTS = [
     title: "marble launcher",
     stack: "autocad / sketchup / prototyping / woodworking",
     thumb: "assets/img/marble-side.jpg",
-    summary: "wooden elastic-band marble catapult with adjustable stop-rod heights to change launch angle and distance.",
+    summary: "wooden elastic-band <strong>marble catapult</strong> with <strong>adjustable stop-rod heights</strong> to tune launch angle and distance.",
     intro: "wooden marble launcher drafted in autocad and sketchup with selectable stop-bar positions.",
     bullets: [
       { text: "drafted part dimensions in autocad and checked arm clearances in sketchup" },
@@ -208,16 +208,16 @@ const PROJECTS = [
     title: "popsicle bridge",
     stack: "autocad / sketchup / structural design",
     thumb: "assets/img/bridge-loadtest.jpg",
-    summary: "x-braced popsicle stick crane/bridge modeled in cad that held 25+ lbs on the school load tester.",
+    summary: "x-braced popsicle stick <strong>truss bridge</strong> modeled in <strong>cad</strong> that <strong>held 185 lbs</strong> with barbell plates on the school load tester.",
     intro: "popsicle stick truss bridge and tower designed in autocad and sketchup and tested under heavy hanging weights.",
     bullets: [
       { text: "designed triangular x-bracing in autocad and sketchup to spread tension and compression across the joints" },
       { text: "added diagonal struts between the vertical tower and top beam to support the overhang" },
-      { text: "held 25+ lb barbell plates on the tdj bridge & crane tester" }
+      { text: "held 185 lbs with barbell plates on the tdj bridge & crane tester" }
     ],
     links: [],
     media: [
-      { type: "image", src: "assets/img/bridge-loadtest.jpg", caption: "holding 25+ lbs on the tdj bridge & crane tester" },
+      { type: "image", src: "assets/img/bridge-loadtest.jpg", caption: "held 185 lbs with barbell plates on the tdj bridge & crane tester" },
       { type: "image", src: "assets/img/bridge-full.jpg", caption: "completed truss bridge & tower assembly" },
       { type: "image", src: "assets/img/bridge-tower.jpg", caption: "vertical x-braced truss column" },
       { type: "image", src: "assets/img/bridge-beam.jpg", caption: "top truss beam assembly on drafting sheet" }
