@@ -4,18 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Minning Song</title>
-  <meta name="description" content="mechatronics engineering student at uwaterloo. building robots, embedded hardware, and mechanical systems.">
+  <meta name="description" content="studying mechatronics engineering @ uwaterloo. i build robots, embedded hardware, and mechanical systems.">
+  <link rel="canonical" href="https://minningsong.com/">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://minningsong.vercel.app/">
+  <meta property="og:url" content="https://minningsong.com/">
   <meta property="og:title" content="Minning Song | Mechatronics Engineering @ UWaterloo">
-  <meta property="og:description" content="mechatronics engineering student at uwaterloo. building robots, embedded hardware, and mechanical systems.">
-  <meta property="og:image" content="https://minningsong.vercel.app/assets/img/og-preview.png?v=2">
+  <meta property="og:description" content="studying mechatronics engineering @ uwaterloo. i build robots, embedded hardware, and mechanical systems.">
+  <meta property="og:image" content="https://minningsong.com/assets/img/og-preview.png?v=3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Minning Song | Mechatronics Engineering @ UWaterloo">
-  <meta name="twitter:description" content="mechatronics engineering student at uwaterloo. building robots, embedded hardware, and mechanical systems.">
-  <meta name="twitter:image" content="https://minningsong.vercel.app/assets/img/og-preview.png?v=2">
+  <meta name="twitter:description" content="studying mechatronics engineering @ uwaterloo. i build robots, embedded hardware, and mechanical systems.">
+  <meta name="twitter:image" content="https://minningsong.com/assets/img/og-preview.png?v=3">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -90,30 +91,15 @@
     <!-- ===================== tabbed work section (projects / experience / blog) ===================== -->
     <section id="work" class="section section-work">
       <div class="container">
-        <div class="work-tabs-header">
-          <div class="section-tabs" role="tablist" aria-label="portfolio sections">
-            <button type="button" class="tab active" role="tab" id="tab-projects" data-tab="projects" aria-selected="true" aria-controls="panel-projects">projects</button>
-            <button type="button" class="tab" role="tab" id="tab-experience" data-tab="experience" aria-selected="false" aria-controls="panel-experience">experience</button>
-            <button type="button" class="tab" role="tab" id="tab-blog" data-tab="blog" aria-selected="false" aria-controls="panel-blog">blog</button>
-          </div>
-          <figure class="corner corner-inline corner-work active" data-tab-ascii="projects" data-ascii="spin" data-src="racket" data-tone="contrast" data-tol="0" data-cols="46" data-rows="20" aria-hidden="true">
-            <pre></pre>
-          </figure>
-          <figure class="corner corner-inline corner-work" data-tab-ascii="experience" data-ascii="torus" data-cols="44" data-rows="18" aria-hidden="true">
-            <pre></pre>
-          </figure>
-          <figure class="corner corner-inline corner-work" data-tab-ascii="blog" data-ascii="gear" data-cols="46" data-rows="18" aria-hidden="true">
-            <pre></pre>
-          </figure>
-        </div>
+        <div class="work-divider" aria-hidden="true"></div>
 
         <!-- projects panel (default open) -->
-        <div class="tab-panel active" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects">
+        <div class="tab-panel active" id="panel-projects" role="tabpanel" aria-label="projects">
           <div class="work-grid" id="work-grid"></div>
         </div>
 
         <!-- experience panel (vertical timeline) -->
-        <div class="tab-panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience">
+        <div class="tab-panel" id="panel-experience" role="tabpanel" aria-label="experience">
           <div class="v-timeline">
             <article class="v-entry current stagger-item">
               <div class="v-date">
@@ -194,7 +180,7 @@
         </div>
 
         <!-- blog panel -->
-        <div class="tab-panel" id="panel-blog" role="tabpanel" aria-labelledby="tab-blog">
+        <div class="tab-panel" id="panel-blog" role="tabpanel" aria-label="blog">
           <p class="blog-soon stagger-item">coming soon.</p>
         </div>
       </div>
@@ -268,6 +254,7 @@
   </div>
 
   <script src="js/ascii-src.js"></script>
+  <script src="js/wireframes.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

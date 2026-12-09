@@ -366,16 +366,17 @@ function animatePanelItems(panel) {
   items.forEach((el) => el.classList.add("in"));
 }
 
-function switchTab(tabName, { updateHash = false } = {}) {
-  const tabs = [...document.querySelectorAll(".section-tabs .tab")];
-  const panels = [...document.querySelectorAll(".tab-panel")];
-  const asciis = [...document.querySelectorAll("[data-tab-ascii]")];
+let currentWorkTab = "projects";
 
-  tabs.forEach((t) => {
-    const on = t.dataset.tab === tabName;
-    t.classList.toggle("active", on);
-    t.setAttribute("aria-selected", String(on));
+function updateTopNavActive(activeNav) {
+  document.querySelectorAll(".site-top-nav [data-nav]").forEach((link) => {
+    link.classList.toggle("active", link.dataset.nav === activeNav);
   });
+}
+
+function switchTab(tabName, { updateHash = false, animate = true } = {}) {
+  currentWorkTab = tabName;
+  const panels = [...document.querySelectorAll(".tab-panel")];
 
   let activePanel = null;
   panels.forEach((p) => {
@@ -384,11 +385,7 @@ function switchTab(tabName, { updateHash = false } = {}) {
     if (on) activePanel = p;
   });
 
-  asciis.forEach((fig) => {
-    fig.classList.toggle("active", fig.dataset.tabAscii === tabName);
-  });
-
-  if (activePanel) animatePanelItems(activePanel);
+  if (activePanel && animate) animatePanelItems(activePanel);
   if (updateHash) history.replaceState(null, "", `#${tabName}`);
 }
 
@@ -411,30 +408,41 @@ function renderProjectsGrid() {
 
     return `
       <button type="button" class="work-card stagger-item" data-open-project="${idx}">
-        <div class="work-media">${mediaHtml}</div>
+        <div class="work-media">
+          <div class="work-wireframe-stage" aria-hidden="true">
+            <canvas class="work-wireframe" data-wireframe="${p.id}"></canvas>
+          </div>
+          <div class="work-real-media">${mediaHtml}</div>
+        </div>
         <h3 class="work-card-title">${p.title}<span class="work-year">${p.year}</span></h3>
         <p class="work-card-desc">${p.summary}</p>
       </button>
     `;
   }).join("");
 
-  // instant video preview on hover for projects with videos
+  if (typeof window.initProjectWireframes === "function") {
+    window.initProjectWireframes();
+  }
+
+  // hover reveals real photo / plays video immediately; leaving returns to 3D wireframe banner
   grid.querySelectorAll(".work-card").forEach((card) => {
     const hoverVid = card.querySelector(".work-hover-video");
     const soloVid = card.querySelector(".work-solo-video");
     const vid = hoverVid || soloVid;
-    if (!vid) return;
 
     card.addEventListener("mouseenter", () => {
+      card.classList.add("is-hovered");
+      if (!vid) return;
       card.classList.add("playing");
-      if (hoverVid && vid.readyState >= 1) {
-        // start cleanly from beginning if paused at end
-        if (vid.ended) vid.currentTime = 0;
+      if (hoverVid && vid.readyState >= 1 && vid.ended) {
+        vid.currentTime = 0;
       }
       vid.play().catch(() => {});
     });
 
     card.addEventListener("mouseleave", () => {
+      card.classList.remove("is-hovered");
+      if (!vid) return;
       card.classList.remove("playing");
       vid.pause();
       if (hoverVid) {
@@ -452,24 +460,21 @@ function renderProjectsGrid() {
 
 function initTabsAndNav() {
   const workSection = document.getElementById("work");
-  const tabs = [...document.querySelectorAll(".section-tabs .tab")];
+  let workRevealed = false;
 
-  tabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      switchTab(tab.dataset.tab, { updateHash: true });
-    });
-  });
-
-  // top nav & latest build links: smooth accelerating scroll + auto-open tab
+  // top nav & latest build links: smooth accelerating scroll + auto-open panel
   document.querySelectorAll("[data-nav]").forEach((link) => {
     link.addEventListener("click", (e) => {
       const target = link.dataset.nav;
       e.preventDefault();
       if (target === "me") {
         history.replaceState(null, "", "#me");
+        updateTopNavActive("me");
         smoothScrollToY(0);
       } else {
-        switchTab(target, { updateHash: true });
+        workRevealed = true;
+        switchTab(target, { updateHash: true, animate: true });
+        updateTopNavActive(target);
         if (workSection) {
           const y = workSection.getBoundingClientRect().top + window.scrollY;
           smoothScrollToY(y);
@@ -478,23 +483,33 @@ function initTabsAndNav() {
     });
   });
 
-  // initial tab from hash (defaults to projects)
+  // initial panel from hash (defaults to projects)
   const initialHash = location.hash.slice(1);
-  const initialTab = ["projects", "experience", "blog"].includes(initialHash) ? initialHash : "projects";
-  switchTab(initialTab);
+  const isWorkHash = ["projects", "experience", "blog"].includes(initialHash);
+  const initialTab = isWorkHash ? initialHash : "projects";
+  switchTab(initialTab, { animate: isWorkHash });
+  updateTopNavActive(isWorkHash ? initialTab : "me");
 
   // replay stagger cleanly when first scrolling down into #work
   if ("IntersectionObserver" in window && workSection) {
-    let seen = false;
     const io = new IntersectionObserver((entries) => {
-      if (entries[0]?.isIntersecting && !seen) {
-        seen = true;
+      if (entries[0]?.isIntersecting && !workRevealed) {
+        workRevealed = true;
         const activePanel = workSection.querySelector(".tab-panel.active");
         if (activePanel) animatePanelItems(activePanel);
         io.disconnect();
       }
     }, { threshold: 0.08 });
     io.observe(workSection);
+  }
+
+  // keep single top nav pill active highlight synced with scroll position
+  if (workSection) {
+    const syncNavOnScroll = () => {
+      const workTop = workSection.getBoundingClientRect().top;
+      updateTopNavActive(workTop <= window.innerHeight * 0.45 ? currentWorkTab : "me");
+    };
+    window.addEventListener("scroll", syncNavOnScroll, { passive: true });
   }
 }
 
